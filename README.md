@@ -29,7 +29,7 @@
 > App that uses choice architecture and design friction to cut phone distraction at social gatherings
 
 Built as a 4-person graduation project. Recognized with:
-- 🏆 **AMCIS 2026 (SIG HCI) Top 25 Paper**
+- 📄 **Published at AMCIS 2026 (SIG HCI)**
 - 🎖 **InnoServe 佳作（Honorable Mention）**
 
 Features real-time WebSocket meeting rooms, shared group pet system, gacha machine, mini-games, group chat, and a full CI/CD pipeline (pytest + Playwright E2E → AWS Amplify + EC2).
